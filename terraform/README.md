@@ -16,7 +16,7 @@ The infrastructure includes:
 
 ### Architecture Diagram
 
-![AI Agent Infrastructure on AWS Fargate](../.gemini/antigravity/brain/5283ae84-7f39-42e1-9623-6cef32cebb0c/aws_architecture_diagram_1763896975923.png)
+
 
 ### Architecture Components
 
